@@ -74,6 +74,7 @@ Consistent LeetCode solutions in C++ covering DSA topics for coding interviews a
 | [2169-count-operations-to-obtain-zero](https://github.com/premk45125/LeetCode-Solutions/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/premk45125/LeetCode-Solutions/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/premk45125/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/premk45125/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2739-total-distance-traveled](https://github.com/premk45125/LeetCode-Solutions/tree/master/2739-total-distance-traveled) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/premk45125/LeetCode-Solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/premk45125/LeetCode-Solutions/tree/master/3222-find-the-winning-player-in-coin-game) |
@@ -222,6 +223,7 @@ Consistent LeetCode solutions in C++ covering DSA topics for coding interviews a
 | [1832-check-if-the-sentence-is-pangram](https://github.com/premk45125/LeetCode-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/premk45125/LeetCode-Solutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/premk45125/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2295-replace-elements-in-an-array](https://github.com/premk45125/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/premk45125/LeetCode-Solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2363-merge-similar-items](https://github.com/premk45125/LeetCode-Solutions/tree/master/2363-merge-similar-items) |
 | [2418-sort-the-people](https://github.com/premk45125/LeetCode-Solutions/tree/master/2418-sort-the-people) |
@@ -447,6 +449,7 @@ Consistent LeetCode solutions in C++ covering DSA topics for coding interviews a
 | [2089-find-target-indices-after-sorting-array](https://github.com/premk45125/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/premk45125/LeetCode-Solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2256-minimum-average-difference](https://github.com/premk45125/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/premk45125/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2363-merge-similar-items](https://github.com/premk45125/LeetCode-Solutions/tree/master/2363-merge-similar-items) |
 | [2418-sort-the-people](https://github.com/premk45125/LeetCode-Solutions/tree/master/2418-sort-the-people) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/premk45125/LeetCode-Solutions/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
