@@ -72,6 +72,7 @@ Consistent LeetCode solutions in C++ covering DSA topics for coding interviews a
 | [0682-baseball-game](https://github.com/premk45125/LeetCode-Solutions/tree/master/0682-baseball-game) |
 | [1260-shift-2d-grid](https://github.com/premk45125/LeetCode-Solutions/tree/master/1260-shift-2d-grid) |
 | [1688-count-of-matches-in-tournament](https://github.com/premk45125/LeetCode-Solutions/tree/master/1688-count-of-matches-in-tournament) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/premk45125/LeetCode-Solutions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2169-count-operations-to-obtain-zero](https://github.com/premk45125/LeetCode-Solutions/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/premk45125/LeetCode-Solutions/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/premk45125/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -230,6 +231,7 @@ Consistent LeetCode solutions in C++ covering DSA topics for coding interviews a
 | [1935-maximum-number-of-words-you-can-type](https://github.com/premk45125/LeetCode-Solutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/premk45125/LeetCode-Solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/premk45125/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/premk45125/LeetCode-Solutions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2295-replace-elements-in-an-array](https://github.com/premk45125/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/premk45125/LeetCode-Solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2363-merge-similar-items](https://github.com/premk45125/LeetCode-Solutions/tree/master/2363-merge-similar-items) |
@@ -336,6 +338,7 @@ Consistent LeetCode solutions in C++ covering DSA topics for coding interviews a
 | [1710-maximum-units-on-a-truck](https://github.com/premk45125/LeetCode-Solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/premk45125/LeetCode-Solutions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/premk45125/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/premk45125/LeetCode-Solutions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/premk45125/LeetCode-Solutions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2363-merge-similar-items](https://github.com/premk45125/LeetCode-Solutions/tree/master/2363-merge-similar-items) |
 | [2418-sort-the-people](https://github.com/premk45125/LeetCode-Solutions/tree/master/2418-sort-the-people) |
@@ -465,6 +468,7 @@ Consistent LeetCode solutions in C++ covering DSA topics for coding interviews a
 | [2053-kth-distinct-string-in-an-array](https://github.com/premk45125/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/premk45125/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/premk45125/LeetCode-Solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/premk45125/LeetCode-Solutions/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2256-minimum-average-difference](https://github.com/premk45125/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/premk45125/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2363-merge-similar-items](https://github.com/premk45125/LeetCode-Solutions/tree/master/2363-merge-similar-items) |
